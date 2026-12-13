@@ -1,0 +1,26 @@
+{
+  "packages": [
+    {
+      "ecosystem": "PyPI",
+      "name": "fictional-parser",
+      "version": "1.0"
+    },
+    {
+      "ecosystem": "PyPI",
+      "name": "fictional-client",
+      "version": "2.0"
+    }
+  ],
+  "advisories": [
+    {
+      "id": "DEMO-001",
+      "ecosystem": "PyPI",
+      "name": "fictional-parser",
+      "affected_versions": [
+        "1.0"
+      ],
+      "severity": 8.1,
+      "fixed_version": "1.1"
+    }
+  ]
+}
