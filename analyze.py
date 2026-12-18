@@ -1,8 +1,13 @@
 """Match package inventories against synthetic exact-version advisories."""
 def analyze(data):
     findings = []
+    advisories = data["advisories"]
+    for advisory in advisories:
+        versions = advisory["affected_versions"]
+        if not isinstance(versions, list) or any(not isinstance(v, str) for v in versions):
+            raise ValueError("affected_versions must be an array of version strings")
     for package in data["packages"]:
-        for advisory in data["advisories"]:
+        for advisory in advisories:
             if (package["ecosystem"].casefold() == advisory["ecosystem"].casefold()
                 and package["name"].casefold() == advisory["name"].casefold()
                 and package["version"] in advisory["affected_versions"]):

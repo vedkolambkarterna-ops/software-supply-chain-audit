@@ -11,6 +11,22 @@ python -m unittest -v
 
 Python 3.10+; no third-party dependencies. Inputs are fictional. This is an AI-assisted learning prototype, not a production tool.
 
+## Sample output
+
+The fictional advisory covers version 1.0 and lists 1.1 as the fix. Supply affected_versions as an array of strings. A single string could accidentally match a shorter version as a substring.
+
+```json
+[
+  {
+    "package": "fictional-parser",
+    "version": "1.0",
+    "advisory": "DEMO-001",
+    "severity": 8.1,
+    "fixed_version": "1.1"
+  }
+]
+```
+
 ## Expected result
 
 One affected package in the sample. Advisory IDs and packages are fictional.
